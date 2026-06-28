@@ -1,0 +1,5 @@
+numpy>=1.24
+pillow>=10.0
+pyserial>=3.5
+tifffile>=2026.6.1
+imagecodecs>=2026.6.6
